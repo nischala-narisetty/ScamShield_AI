@@ -165,14 +165,3 @@ ScamShield_AI/
 - Multilingual transformer inference (`xlm-roberta-base`) is wired as a modular option in `classifier.py` but disabled by default to keep local Windows installs lightweight.
 - Google Safe Browsing and generative LLM chat require user-supplied API keys.
 
----
-
-## Hackathon Presentation Demo Flow (3–4 Minutes)
-
-1. **Landing Page** — Show the animated shield, floating Roman Telugu threat card, and clear regional focus.
-2. **AI Message Scanner** — Click **"Roman Telugu KYC Scam"** → highlight exact phrases (`ivala block avuthundi`, `KYC update`, `OTP enter cheyyandi`), toggle **Telugu explanation (`తెలుగు`)**, show actual domain `fake-login.com`.
-3. **False-Positive Resilience** — Click **"Legitimate Bank OTP Warning"** → show how defensive context prevents falsely flagging genuine bank safety alerts.
-4. **Link Trust Analyzer** — Inspect `https://sbi.co.in.fake-login.com/kyc` and `http://192.168.1.50:8080/yono-login`; explain why HTTPS ≠ legitimacy.
-5. **Ask Before You Click** — Run combined message + URL fusion and highlight the red warning banner.
-6. **Cyber Safety Assistant** — Ask `"Naku OTP adigaru, em cheyyali?"` and `"I lost money to a scam. What should I do immediately?"` (shows `1930` & `cybercrime.gov.in` + transparent fallback badge).
-7. **Dashboard & Privacy** — Show real database-derived charts, toggle **"Store raw message text"** off in Settings, and export CSV/PDF.
