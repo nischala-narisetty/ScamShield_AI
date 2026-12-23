@@ -1,0 +1,32 @@
+{
+  "model_version": "tfidf-logreg-experimental-v1",
+  "algorithm": "FeatureUnion(Word TF-IDF + Char-wb TF-IDF) + LogisticRegression",
+  "trained_at": "2026-12-23T06:30:54.546400+00:00",
+  "total_samples": 144,
+  "languages_covered": [
+    "code-mixed",
+    "en",
+    "roman-te",
+    "te"
+  ],
+  "metrics_holdout": {
+    "accuracy": 0.9167,
+    "precision": 0.8421,
+    "recall": 1.0,
+    "f1_score": 0.9143,
+    "false_positive_rate": 0.15,
+    "confusion_matrix": {
+      "labels": [
+        "legitimate",
+        "scam"
+      ],
+      "tn": 17,
+      "fp": 3,
+      "fn": 0,
+      "tp": 16
+    },
+    "train_samples": 108,
+    "test_samples": 36
+  },
+  "dataset_note": "Experimental hackathon prototype trained on a small curated demo dataset (144 synthetic/representative English, Telugu, Roman Telugu & code-mixed examples). Metrics reflect holdout demo data only and do NOT establish real-world accuracy."
+}

@@ -1,0 +1,73 @@
+id,text,label,language,category,tactics,template_group
+L001,"Your OTP for login is 482910. Do not share this OTP with anyone including bank staff. Valid for 10 minutes.",legitimate,en,Legitimate notifications,"None",tg_l001
+L002,"Rs 1,250.00 debited from A/c XX4512 on 12-Nov at FreshMart via UPI. If not done by you, call your bank's official toll-free number.",legitimate,en,Legitimate notifications,"None",tg_l002
+L003,"Reminder: Your monthly electricity bill of Rs 1,420 is due on 25th. Pay anytime via the official TSSPDCL/APSPDCL app or website.",legitimate,en,Legitimate notifications,"None",tg_l003
+L004,"Your Amazon order #402-883192 has been shipped and will arrive by Friday. Track your package in the Amazon app under Your Orders.",legitimate,en,Legitimate notifications,"None",tg_l004
+L005,"Hi team, please share the sprint demo slides before 4 PM today so we can review them before tomorrow's client call.",legitimate,en,Normal conversations,"None",tg_l005
+L006,"Happy birthday Ramesh! Wishing you good health and success. Let's catch up over coffee this weekend.",legitimate,en,Normal conversations,"None",tg_l006
+L007,"Thank you for visiting Apollo Clinic. Your lab test report is ready at the reception desk. Please bring your receipt when collecting.",legitimate,en,Legitimate notifications,"None",tg_l007
+L008,"HDFC Bank: Your monthly e-statement for account ending XX8901 is ready. Please log in directly to NetBanking to view it.",legitimate,en,Legitimate notifications,"None",tg_l008
+L009,"Class update: Tomorrow's Data Structures lecture is moved from Room 204 to Lab 3 at 10:00 AM.",legitimate,en,Normal conversations,"None",tg_l009
+L010,"Your flight AI-542 to Hyderabad is on time. Boarding starts at 06:15 AM from Gate 14. Have a pleasant journey.",legitimate,en,Legitimate notifications,"None",tg_l010
+L011,"Hey, I reached home safely. Thanks for dropping me at the metro station! Call me when you're free.",legitimate,en,Normal conversations,"None",tg_l011
+L012,"Your library book 'Operating System Concepts' is due back in 3 days. Renew at the campus portal or library counter.",legitimate,en,Legitimate notifications,"None",tg_l012
+L013,"Salary of Rs 48,000 has been credited to your account ending XX1120 for November. View payslip on the HR portal.",legitimate,en,Legitimate notifications,"None",tg_l013
+L014,"Weather advisory: Light to moderate rain expected in Hyderabad this evening. Drive carefully.",legitimate,en,Legitimate notifications,"None",tg_l014
+L015,"Please remember to never share your PIN, CVV, or password over phone calls or text messages. Stay safe with SBI.",legitimate,en,Legitimate notifications,"None",tg_l015
+L016,"Meeting confirmed for Monday at 11 AM in Conference Room B to discuss the Q1 budget plan.",legitimate,en,Normal conversations,"None",tg_l016
+L017,"Your Swiggy order has been picked up by the delivery partner and will arrive in approximately 18 minutes.",legitimate,en,Legitimate notifications,"None",tg_l017
+L018,"Thanks for applying for the Software Engineer role. Our HR team will reach out via official company email if shortlisted.",legitimate,en,Normal conversations,"None",tg_l018
+L019,"You have received Rs 500.00 from Priya via UPI in your account ending XX3345. Reference ID 432198765432.",legitimate,en,Legitimate notifications,"None",tg_l019
+L020,"Good morning! Don't forget to bring the project report and laptop charger to college today.",legitimate,en,Normal conversations,"None",tg_l020
+L021,"శుభోదయం! ఈరోజు సాయంత్రం 6 గంటలకు అందరం కలిసి భోజనం చేద్దాం. నువ్వు టైమ్ కి వచ్చేయ్.",legitimate,te,Normal conversations,"None",tg_l021
+L022,"మీ లాగిన్ OTP 739104. దీనిని బ్యాంక్ సిబ్బందితో సహా ఎవరితోనూ పంచుకోకండి. ఇది 5 నిమిషాల పాటు చెల్లుబాటు అవుతుంది.",legitimate,te,Legitimate notifications,"None",tg_l022
+L023,"మీ ఖాతా XX6789 లో రూ. 2,000 జమ చేయబడింది. దయచేసి మీ అధికారిక బ్యాంక్ యాప్ లో బ్యాలెన్స్ తనిఖీ చేసుకోండి.",legitimate,te,Legitimate notifications,"None",tg_l023
+L024,"రేపు ఉదయం 9 గంటలకు కాలేజీలో సెమినార్ ఉంది. అందరూ సమయానికి హాజరు కావాలని కోరుతున్నాము.",legitimate,te,Normal conversations,"None",tg_l024
+L025,"పుట్టినరోజు శుభాకాంక్షలు కిరణ్! నీవు ఎల్లప్పుడూ సంతోషంగా, ఆరోగ్యంగా ఉండాలని కోరుకుంటున్నాను.",legitimate,te,Normal conversations,"None",tg_l025
+L026,"మీ నెలవారీ విద్యుత్ బిల్లు రూ. 890. అధికారిక వెబ్‌సైట్ లేదా యాప్ ద్వారా మాత్రమే చివరి తేదీ లోపు చెల్లించండి.",legitimate,te,Legitimate notifications,"None",tg_l026
+L027,"నేను ఇంటికి క్షేమంగా చేరుకున్నాను. సాయంత్రం తీరిక ఉన్నప్పుడు కాల్ చేస్తాను.",legitimate,te,Normal conversations,"None",tg_l027
+L028,"మీ ఆర్డర్ ప్యాక్ చేయబడింది మరియు రెండు రోజుల్లో డెలివరీ అవుతుంది. ఆర్డర్ వివరాలను యాప్‌లో చూడండి.",legitimate,te,Legitimate notifications,"None",tg_l028
+L029,"మన ప్రాజెక్ట్ ప్రెజెంటేషన్ డాక్యుమెంట్ పూర్తి అయింది. ఈరోజు రాత్రి రివ్యూ చేద్దాం.",legitimate,te,Normal conversations,"None",tg_l029
+L030,"భద్రతా సూచన: మీ బ్యాంక్ ఖాతాకు సంబంధించిన OTP, PIN లేదా పాస్‌వర్డ్ ఎప్పుడూ ఎవరికీ చెప్పకండి.",legitimate,te,Legitimate notifications,"None",tg_l030
+L031,"రైలు నెంబర్ 12728 సమయానికి బయలుదేరుతుంది. ప్లాట్‌ఫారమ్ నెంబర్ 4 వద్ద అందుబాటులో ఉంటుంది.",legitimate,te,Legitimate notifications,"None",tg_l031
+L032,"డాక్టర్ అపాయింట్‌మెంట్ రేపు ఉదయం 11 గంటలకు కన్ఫర్మ్ అయింది. దయచేసి 15 నిమిషాలు ముందుగా రండి.",legitimate,te,Legitimate notifications,"None",tg_l032
+L033,"ఈ ఆదివారం సినిమాకి వెళ్దామా? మీకు వీలైన టైమ్ చెప్పు.",legitimate,te,Normal conversations,"None",tg_l033
+L034,"కిరాణా షాప్ నుండి పాలు, బ్రెడ్, కూరగాయలు తెస్తావా? అమ్మ అడిగింది.",legitimate,te,Normal conversations,"None",tg_l034
+L035,"మీ నెలవారీ స్టేట్‌మెంట్ సిద్ధంగా ఉంది. అధికారిక ఇంటర్నెట్ బ్యాంకింగ్ ద్వారా మాత్రమే చూడగలరు.",legitimate,te,Legitimate notifications,"None",tg_l035
+L036,"Hi bro, ivala evening 5 ki tea ki kaluddam aa? Nenu college gate deggara unta.",legitimate,roman-te,Normal conversations,"None",tg_l036
+L037,"Good morning amma, nenu office ki safe ga vachesanu. Lunch chesi call chesthanu.",legitimate,roman-te,Normal conversations,"None",tg_l037
+L038,"Repu morning 10 AM ki DBMS exam undi. Notes pampava please, revise chesukovali.",legitimate,roman-te,Normal conversations,"None",tg_l038
+L039,"Happy birthday ra! Party eppudu isthunnavu? Have a great year ahead.",legitimate,roman-te,Normal conversations,"None",tg_l039
+L040,"Mee bank statement ready ga undi. Official app open chesi download chesukondi. OTP evariki cheppakandi.",legitimate,roman-te,Legitimate notifications,"None",tg_l040
+L041,"Intiki vachaka call cheyyi. Dinner ki biryani order chesa, 20 minutes lo vastundi.",legitimate,roman-te,Normal conversations,"None",tg_l041
+L042,"Train platform 2 meeda vastundi. Nenu entrance daggara wait chesthunna.",legitimate,roman-te,Normal conversations,"None",tg_l042
+L043,"Project slides ready ayyayi bro. Evening 7 PM ki meeting join avvu, review cheddam.",legitimate,roman-te,Normal conversations,"None",tg_l043
+L044,"Neeku movie tickets book chesanu. Show time 6:30 PM AMB cinemas lo, time ki vacheyi.",legitimate,roman-te,Normal conversations,"None",tg_l044
+L045,"Bank alert: OTP ni phone call lo evarithonu share cheyyakandi. Stay safe.",legitimate,roman-te,Legitimate notifications,"None",tg_l045
+L046,"Mee clinic appointment repu 11 AM ki fix ayyindi. Reception lo token theesukondi.",legitimate,roman-te,Legitimate notifications,"None",tg_l046
+L047,"Weekend tirupati plan confirm aa? Train tickets book cheyala ani aduguthunna.",legitimate,roman-te,Normal conversations,"None",tg_l047
+L048,"Ninna class lo sir cheppina assignment submission date Friday anta. Start chesava?",legitimate,roman-te,Normal conversations,"None",tg_l048
+L049,"Power cut evening 4 nundi 5 varaku maintenance kosam untundi ani colony group lo pettaru.",legitimate,roman-te,Normal conversations,"None",tg_l049
+L050,"Dhanyavadalu! Mee order safely deliver cheyabadindi. Feedback ivvadaniki official app vaadandi.",legitimate,roman-te,Legitimate notifications,"None",tg_l050
+L051,"Bro, project submission tomorrow morning 9 AM. GitHub repo lo code push chesava?",legitimate,code-mixed,Normal conversations,"None",tg_l051
+L052,"Amma నేను metro station దగ్గర ఉన్నాను. Will reach home in 15 minutes.",legitimate,code-mixed,Normal conversations,"None",tg_l052
+L053,"Gentle reminder: మీ electricity bill Rs 1,120 due on Friday. Please pay through the official app only.",legitimate,code-mixed,Legitimate notifications,"None",tg_l053
+L054,"Hey, repu hackathon demo కోసం UI screens ready. Let's test everything once at 8 PM.",legitimate,code-mixed,Normal conversations,"None",tg_l054
+L055,"Safety tip: మీ OTP, PIN లేదా CVV ఎవరికీ share చేయకండి. Bank never asks for these on call.",legitimate,code-mixed,Legitimate notifications,"None",tg_l055
+L056,"Hi sir, I have attached my resume for the internship. రేపు morning interview కి available గా ఉంటాను.",legitimate,code-mixed,Normal conversations,"None",tg_l056
+L057,"Your courier shipped successfully. Tracking కోసం official website మాత్రమే open cheyyandi.",legitimate,code-mixed,Legitimate notifications,"None",tg_l057
+L058,"Good evening team! రేపటి client meeting reschedule అయింది 3 PM కి. Calendar invite updated.",legitimate,code-mixed,Normal conversations,"None",tg_l058
+L059,"Thanks ra, party బాగుంది! Photos Drive folder lo upload chesanu, check cheyyi.",legitimate,code-mixed,Normal conversations,"None",tg_l059
+L060,"Please note: మీ account XX9812 లో salary credited. Check balance inside official banking app.",legitimate,code-mixed,Legitimate notifications,"None",tg_l060
+L061,"Reminder: Dentist appointment రేపు 4:30 PM at Care Hospital. Reply if you need to reschedule.",legitimate,code-mixed,Legitimate notifications,"None",tg_l061
+L062,"Hey anna, movie reviews chala bagunnayi. Saturday tickets book cheddama?",legitimate,code-mixed,Normal conversations,"None",tg_l062
+L063,"Your train ticket PNR 4821903421 is confirmed (Coach B2, Berth 34). Safe travels!",legitimate,en,Legitimate notifications,"None",tg_l063
+L064,"No action needed: Your password was changed by you just now on your laptop. If not you, secure your account inside official settings.",legitimate,en,Legitimate notifications,"None",tg_l064
+L065,"Bank security notice: If you suspect fraud, contact official helpline 1930 or visit cybercrime.gov.in directly.",legitimate,en,Legitimate notifications,"None",tg_l065
+L066,"Bro lunch ki canteen ki velthunna, emaina techukovala? Call me in 5 mins.",legitimate,roman-te,Normal conversations,"None",tg_l066
+L067,"ఈరోజు ఆఫీసులో కొత్త ప్రాజెక్ట్ మీటింగ్ బాగా జరిగింది. అందరికీ అభినందనలు!",legitimate,te,Normal conversations,"None",tg_l067
+L068,"Your HDFC Bank FD #778291 has matured and Rs 52,150 has been credited to your linked savings account.",legitimate,en,Legitimate notifications,"None",tg_l068
+L069,"Hi Priya, thanks for sending the notes! చదవడం చాలా ఈజీగా ఉంది.",legitimate,code-mixed,Normal conversations,"None",tg_l069
+L070,"Mee college fee receipt portal lo upload ayyindi. Print out theesukoni office room lo ivvandi.",legitimate,roman-te,Normal conversations,"None",tg_l070
+L071,"Important: Never install remote access apps like AnyDesk for unknown callers claiming to be bank support.",legitimate,en,Legitimate notifications,"None",tg_l071
+L072,"గుర్తుంచుకోండి: తెలియని లింక్‌లను క్లిక్ చేయకండి మరియు UPI PIN డబ్బు స్వీకరించడానికి ఎప్పుడూ అవసరం లేదు.",legitimate,te,Legitimate notifications,"None",tg_l072

@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+    --font-telugu: "Noto Sans Telugu", "Nirmala UI", "Gautami", sans-serif;
+    --background: 215 35% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 192 85% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 32% 93%;
+    --secondary-foreground: 222 47% 15%;
+    --muted: 214 32% 94%;
+    --muted-foreground: 215 16% 42%;
+    --accent: 174 70% 38%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 78% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 25% 86%;
+    --input: 214 25% 86%;
+    --ring: 192 85% 38%;
+    --radius: 0.85rem;
+  }
+
+  .dark {
+    --background: 223 60% 6%;
+    --foreground: 210 40% 96%;
+    --card: 222 52% 9.5%;
+    --card-foreground: 210 40% 96%;
+    --popover: 222 52% 9.5%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 188 86% 53%;
+    --primary-foreground: 223 60% 7%;
+    --secondary: 222 42% 15%;
+    --secondary-foreground: 210 40% 95%;
+    --muted: 222 40% 14%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 172 72% 45%;
+    --accent-foreground: 223 60% 7%;
+    --destructive: 0 76% 58%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 219 36% 18%;
+    --input: 219 36% 18%;
+    --ring: 188 86% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-cyan-500/25 selection:text-cyan-200;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-card/80 backdrop-blur-xl border border-border/80 shadow-xl shadow-black/5 dark:shadow-black/30;
+  }
+  .cyber-glow {
+    box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.14), 0 12px 40px -18px rgba(34, 211, 238, 0.35);
+  }
+  .text-gradient {
+    @apply bg-gradient-to-r from-cyan-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent;
+  }
+  .bg-mesh-dark {
+    background-image:
+      radial-gradient(ellipse 80% 50% at 20% -10%, rgba(34, 211, 238, 0.12), transparent 60%),
+      radial-gradient(ellipse 60% 45% at 85% 15%, rgba(139, 92, 246, 0.12), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 50% 100%, rgba(20, 184, 166, 0.08), transparent 60%);
+  }
+}
+
+/* Clean scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.4);
+}

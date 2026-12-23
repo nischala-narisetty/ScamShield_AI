@@ -1,0 +1,38 @@
+-- ==============================================================================
+-- ScamShield AI - Optional Local Seed Note
+-- ==============================================================================
+-- By design, ScamShield AI NEVER inserts fabricated user statistics or fake
+-- scan histories into production accounts. New accounts start with 0 scans and
+-- an onboarding state.
+--
+-- To test with realistic data locally:
+-- 1. Register an account via /register in the web app.
+-- 2. Use the AI Message Scanner, Link Trust Analyzer, and Ask Before You Click
+--    pages with the built-in demo examples (English, Telugu, Roman Telugu, and
+--    code-mixed messages) to generate REAL analyzed rows in public.scans.
+--
+-- Optional: after creating a user in Supabase Auth, you may replace the UUID
+-- below with your own test user UUID to insert sample historical scans for demo.
+--
+-- Example (commented out to prevent accidental fake data):
+-- /*
+-- INSERT INTO public.scans (
+--     user_id, scan_type, message_text, detected_language, classification,
+--     risk_level, risk_score, scam_category, detected_tactics, indicators,
+--     explanation, recommended_action, model_version
+-- ) VALUES (
+--     '00000000-0000-0000-0000-000000000000',
+--     'message',
+--     'Mee bank account ivala block avuthundi. KYC update cheyyakapothe account close.',
+--     'Roman Telugu (Code-Mixed)',
+--     'Potential Scam',
+--     'HIGH RISK',
+--     88.0,
+--     'KYC fraud',
+--     '["Urgency", "Threats", "Fear"]'::jsonb,
+--     '[{"phrase": "ivala block avuthundi", "reason": "Urgency and fear tactic"}]'::jsonb,
+--     'Sample demo record.',
+--     'Verify only through your official bank app.',
+--     'seed-demo'
+-- );
+-- */
